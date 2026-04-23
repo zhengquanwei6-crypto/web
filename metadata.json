@@ -1,0 +1,6 @@
+{
+  "name": "ComfyRemote",
+  "description": "A high-performance, mobile-first remote console for ComfyUI. Manage workflows, monitor GPU status, and view generated results from any device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
